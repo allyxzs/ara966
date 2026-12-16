@@ -1,0 +1,8 @@
+{
+  "seed": 42,
+  "duracao_s": 90,
+  "limiar": 0.58,
+  "chuva": 0.45,
+  "vento": 0.1,
+  "data_referencia": "2026-12-16"
+}
